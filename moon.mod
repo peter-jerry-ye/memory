@@ -1,8 +1,8 @@
-name = "moonbit-community/memory"
+name = "moonbit-community/wasmgc_allocator"
 
 version = "0.8.4"
 
-repository = "https://github.com/moonbit-community/memory"
+repository = "https://github.com/moonbit-community/wasmgc-allocator"
 
 license = "Apache-2.0"
 
