@@ -1,0 +1,43 @@
+// Generated file, DON'T EDIT IT
+package "moonbit-community/memory"
+
+// Values
+pub fn allocate(Int32) -> Memory?
+
+// Errors
+
+// Types and methods
+pub struct Memory {
+  offset : Int32
+  length : Int32
+}
+#as_free_fn(free)
+pub fn Memory::free(Self) -> Unit?
+#as_free_fn(load32)
+pub fn Memory::load32(Self, Int32) -> Int32?
+#as_free_fn(load64)
+pub fn Memory::load64(Self, Int32) -> Int64?
+#as_free_fn(load8)
+pub fn Memory::load8(Self, Int32) -> Int32?
+#as_free_fn(load_bytes)
+pub fn Memory::load_bytes(Self) -> Bytes
+#as_free_fn(loadf64)
+pub fn Memory::loadf64(Self, Int32) -> Double?
+pub fn Memory::make(Int32, Int32) -> Self?
+#as_free_fn(reallocate)
+pub fn Memory::reallocate(Self, Int32, Int32) -> Self?
+#as_free_fn(store32)
+pub fn Memory::store32(Self, Int32, Int32) -> Unit?
+#as_free_fn(store64)
+pub fn Memory::store64(Self, Int32, Int64) -> Unit?
+#as_free_fn(store8)
+pub fn Memory::store8(Self, Int32, Int32) -> Unit?
+#as_free_fn(store_bytes)
+pub fn Memory::store_bytes(Self, Bytes) -> Unit
+#as_free_fn(storef64)
+pub fn Memory::storef64(Self, Int32, Double) -> Unit?
+pub impl Show for Memory
+
+// Type aliases
+
+// Traits
